@@ -1,0 +1,10 @@
+Vendor: NileCraft Studio
+Invoice No: EN-42
+Date: 2026-11-30
+Currency: EGP
+Design service 1 * 800.00 = 800.00
+Hosting 12 x 50.00 = 600.00
+Subtotal: 1,400.00
+VAT 14%: 196.00
+Discount: 96.00
+Total: 1,500.00
