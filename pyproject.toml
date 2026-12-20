@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-invoice-pipeline"
+version = "0.2.0"
+description = "Parse Arabic invoice OCR text into structured, arithmetic-validated JSON"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Studio" }]
+keywords = ["arabic", "invoice", "ocr", "parsing", "validation"]
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
