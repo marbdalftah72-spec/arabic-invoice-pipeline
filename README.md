@@ -10,7 +10,7 @@ JSON** — with mismatches reported as explicit warnings, never silently
 "corrected".
 
 Built by **Ammar Studio** — AI engineering student, Egypt.
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) ·
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) ·
 [GitHub](https://github.com/marbdalftah72-spec)
 
 ---
